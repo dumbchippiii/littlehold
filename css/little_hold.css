@@ -1,0 +1,584 @@
+body {
+  font-family: barlow;
+}
+
+.col-md-12 {
+  padding: 0;
+}
+
+.navbar {
+  box-shadow: none;
+}
+
+.navbar-brand>img {
+  height: 55px;
+}
+
+@media (min-width: 992px) {
+  .navbar .navbar-brand {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+.navbar-custom {
+  background-color: #ffff;
+  padding: 20px;
+}
+
+.d-lg-flex {
+  gap: 25px;
+}
+
+
+/* Make navbar fixed at top */
+.navbar-custom {
+  background-color: rgb(255 255 255 / 70%);
+  backdrop-filter: blur(30px);
+  padding: 15px;
+  position: fixed;
+  top: 20px;
+  left: 60px;
+  width: 90%;
+  z-index: 999;
+  box-shadow: 0 2px 4px rgb(0 0 0 / 19%);
+  border-radius: 100px;
+  border: 3px solid rgb(255 255 255 / 27%);
+}
+
+/* Ensure image fits cleanly */
+.object-fit-cover {
+  object-fit: cover;
+  height: 100%;
+}
+
+ul.navbar-nav.nab-con li a {
+  margin-right: 25px;
+}
+
+/* Make sure parent row has position relative */
+.row.position-relative {
+  min-height: 400px;
+  /* or use min-vh-100 for full height */
+}
+
+/* -------------------------------- Mobile navbar fix -------------------------------- */
+@media (max-width: 991.98px) {
+  .navbar-custom {
+    left: 50%;
+    transform: translateX(-50%);
+    width: 95%;
+    top: 10px;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.1);
+    background-color: #e9ecef1f;
+  }
+
+  .navbar .navbar-brand {
+    position: static;
+    transform: none;
+  }
+}
+
+
+/* -------------------------------nav-bar----------------------------- */
+
+
+.text1 h2 {
+  font-weight: 800;
+  color: #ee2b72;
+  font-size: 70px;
+}
+
+.product-card {
+  border: 1px solid #eee;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-info {
+  background: #fff;
+}
+
+.product-actions {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.product-card:hover .product-actions {
+  opacity: 1;
+}
+
+.product-actions .icon {
+  background: #fff;
+  border-radius: 50%;
+  padding: 8px;
+  text-decoration: none;
+  color: #333;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: background0.3s ease;
+}
+
+.product-actions .icon:hover {
+  background: #f0f0f0;
+}
+
+.hero-section {
+  min-height: 100vh;
+  /* full screen height */
+  background-image: url("../assets/1x/cover2.png");
+  background-size: cover;
+  background-position: center;
+  height: 553px;
+}
+
+.text1 .btn {
+  background: #f37e91;
+  color: #fff;
+  padding: 12px 30px;
+  display: inline-block;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.text1 {
+  max-width: 500px;
+  margin-left: 0;
+  padding: 40px;
+  margin-top: 20px;
+}
+
+
+/* <!-- --------------------------------products---------------------------------------- --> */
+.product-card2 {
+  border: 1px solid #eee;
+  border-radius: 15px;
+  background: #feebcc;
+  transition:
+    box-shadow 0.4s ease,
+    transform 0.4s ease,
+    border 0.4s ease,
+    background-color 0.4s ease;
+}
+
+.product-card2:hover {
+  border: 1.5px solid #feebcc;
+  background-color: #fff;
+  /* you have it as #ffff which is fine */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-8px);
+  /* pop upward smoothly */
+}
+
+/* Hover icons container */
+.product-icons {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+/* Show icons on hover */
+.product-card2:hover .product-icons {
+  opacity: 1;
+}
+
+/* Icon style */
+.product-icons .icon {
+  background: #fff;
+  border-radius: 50%;
+  padding: 10px 13px;
+  text-decoration: none;
+  color: #333;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: background 0.3s ease;
+}
+
+.product-icons .icon:hover {
+  background: #feebcc;
+}
+
+
+.product-image img {
+  max-width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.product-name {
+  font-size: 1rem;
+  color: #000;
+}
+
+.product-price {
+  font-size: 1rem;
+  color: #000;
+}
+
+.mb-2-our {
+  color: #f8b54b;
+  font-weight: 600;
+  text-align: center;
+  font-family: DynaPuff, Lora;
+}
+
+.slo {
+  text-align: center;
+}
+
+.card {
+  border: none;
+  border-radius: 0;
+  box-shadow: 2px 6px 8px 0 rgba(22, 22, 26, 0.18);
+}
+
+.carousel-inner {
+  padding: 1em;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  background-color: #e1e1e1;
+  width: 6vh;
+  height: 6vh;
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.carousel-control-prev span,
+.carousel-control-next span {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+@media screen and (min-width: 577px) {
+  .cards-wrapper {
+    display: flex;
+  }
+
+  .card {
+    margin: 0 0.5em;
+    width: calc(100% / 2);
+    text-align: center;
+  }
+
+  .image-wrapper {
+    height: 20vw;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .card:not(:first-child) {
+    display: none;
+  }
+}
+
+.image-wrapper img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+/* --------------------------------clouds--------------------------------------- */
+.clouds-section {
+  background-image: url("../assets/1x/clouds.png");
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  padding: 60px 20px;
+}
+
+.trust-text {
+  max-width: 100%;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 40px;
+  border-radius: 8px;
+  margin: auto;
+}
+
+.trust-text h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+  font-family: DynaPuff, Lora;
+  color: #53c7dd;
+}
+
+.trust-text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.btn {
+  background-color: #53d0eb;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 50px;
+}
+.btn:hover{
+  background: #fff;
+  color:#f37e91
+  
+}
+.bird-column {
+  position: relative;
+  min-height: 300px;
+  margin-top: -71px;
+}
+
+.bird-img,
+.bird-img2,
+.bird-img3,
+.bird-img4 {
+  position: absolute;
+  max-width: 120px;
+  height: auto;
+  transition: transform 0.2s ease;
+}
+
+.bird-img {
+  top: 0;
+  left: 0;
+}
+
+.bird-img2 {
+  top: 50px;
+  left: 100px;
+}
+
+.bird-img3 {
+  top: 100px;
+  left: 200px;
+}
+
+.bird-img4 {
+  top: 150px;
+  left: 300px;
+}
+
+/* -------------------------------- Mobile responsive -------------------------------- */
+@media (max-width: 768px) {
+  .bird-column {
+    min-height: 250px;
+  }
+
+  .bird-img,
+  .bird-img2,
+  .bird-img3,
+  .bird-img4 {
+    max-width: 70px;
+  }
+
+  .trust-text {
+    margin-top: 30px;
+    /* spacing between birds and text */
+    padding: 20px;
+  }
+}
+
+/* <!-- --------------------------------offer cards---------------------------------------- --> */
+
+.info-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.icon-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f7fa;
+  border-radius: 12px;
+  width: 60px;
+  height: 60px;
+}
+
+.icon-box i {
+  font-size: 28px;
+  color: #444;
+  /* adjust to your brand color */
+}
+
+.icon-box>.bi-truck {
+  color: #53c7dd;
+}
+
+.icon-box>.bi-shield-check {
+  color: #53dd68;
+}
+
+.icon-box>.bi-arrow-counterclockwise {
+  color: #F7B54A;
+}
+
+.icon-box>.bi-headset {
+  color: #f37a8e;
+}
+
+/* --------------------------------reviews----------------------------------- */
+.review-card {
+  background: #f9f9f9;
+  border-radius: 15px;
+}
+
+.stars {
+  font-size: 1.2rem;
+  color: #1c1c1c;
+}
+
+.reviewer img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.reviews {
+  margin-top: 100px;
+}
+
+/* --------------------------- Footer ------------------------------ */
+
+.footer {
+  background: url("../assets/1x/sub clouds2.png") no-repeat center top;
+  background-size: cover;
+  color: #333;
+  position: relative;
+  margin-top: -150px;
+  /* overlap upwards */
+  padding-top: 200px;
+  /* to push content below the cloud shape */
+}
+
+.footer a {
+  color: #333;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 12px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.payment-icons img {
+  margin-left: 10px;
+}
+
+/* -----------------------subscribe section--------------------------------- */
+.subscribe-section {
+  background: url("../assets/sub clouds.png") no-repeat center top;
+  background-size: cover;
+  padding: 100px 20px;
+  height: 700px;
+  margin-bottom: -160px;
+}
+
+.subscribe-section h2 {
+  font-weight: 800;
+}
+
+.subscribe-form {
+  max-width: 500px;
+  width: 100%;
+}
+
+.subscribe-form .form-control {
+  border-radius: 50px;
+  padding: 15px 20px;
+  border: none;
+}
+#btn1 {
+ border-radius: 50px;
+  padding: 12px 30px;
+  background:#53c7dd ;
+  color: #fff;
+  font-weight: 600;
+  text-transform: uppercase;
+  border: none;
+  margin-top: 10px;
+}
+
+#btn1:hover{
+    background: #ffff;
+    color: #53c7dd;
+    border: 1px solid #53c7dd;
+}
+.btn{
+ border-radius: 50px;
+  padding: 12px 30px;
+  background: #53c7dd;
+  color: #fff;
+  font-weight: 600;
+  text-transform: uppercase;
+  border: none;
+}
+.btn:hover{
+    background: #ffff;
+}
+
+.btn-subscribe {
+  border-radius: 50px;
+  padding: 12px 30px;
+  background: #fff;
+  color: #333;
+  font-weight: 600;
+  text-transform: uppercase;
+  border: none;
+}
+
+.btn-subscribe:hover {
+  background: #f5f5f5;
+}
+
+.text-sub {
+  text-align: center;
+}
+
+.social-icons {
+  text-align: center;
+}
+
+.offer {
+  font-family: DynaPuff, Lora;
+  color: #f37e91;
+}
+
+.cusrev {
+  font-family: DynaPuff, Lora;
+  color: #f8b54b;
+}
+
+.follow{
+  text-align: center;
+}
